@@ -1,0 +1,1877 @@
+{
+  "skills": {
+    "slash": {
+      "id": "slash",
+      "name": "铜弧扫击",
+      "rarity": "common",
+      "icon": "✦",
+      "color": "#e5be83",
+      "desc": "前方扇形斩击，稳定输出",
+      "p": {
+        "dmg": 18,
+        "range": 132,
+        "spread": 1.57,
+        "burn": 0,
+        "burnDps": 0,
+        "wave": 0
+      },
+      "ups": [
+        {
+          "d": "范围 +28",
+          "p": {
+            "range": 160
+          },
+          "d_en": "Range +28"
+        },
+        {
+          "d": "裂口 · 过载灼伤 2 秒",
+          "p": {
+            "burn": 2,
+            "burnDps": 5
+          },
+          "d_en": "Split · Overheat burn 2s"
+        },
+        {
+          "d": "扇形加宽，伤害 +6",
+          "p": {
+            "spread": 2.1,
+            "dmg": 24
+          },
+          "d_en": "Wider arc, damage +6"
+        },
+        {
+          "d": "挥出穿透剑气",
+          "p": {
+            "wave": 1,
+            "dmg": 30
+          },
+          "d_en": "Launch a piercing blade wave"
+        }
+      ],
+      "name_en": "Copper Arc",
+      "desc_en": "A reliable sweeping slash in front of you"
+    },
+    "knife": {
+      "id": "knife",
+      "name": "弹片三连",
+      "rarity": "common",
+      "icon": "➤",
+      "color": "#f5ecd8",
+      "desc": "向前扇形射出三枚铜弹片",
+      "p": {
+        "dmg": 9,
+        "count": 3,
+        "speed": 760,
+        "pierce": 1,
+        "burn": 0,
+        "burnDps": 0,
+        "bounce": 0
+      },
+      "ups": [
+        {
+          "d": "弹片 +1",
+          "p": {
+            "count": 4
+          },
+          "d_en": "Shards +1"
+        },
+        {
+          "d": "弹片过热 · 灼损 1.5 秒",
+          "p": {
+            "dmg": 12,
+            "burn": 1.5,
+            "burnDps": 3
+          },
+          "d_en": "Overheated Shards · Burn for 1.5 seconds"
+        },
+        {
+          "d": "弹片 +2",
+          "p": {
+            "count": 6
+          },
+          "d_en": "Shards +2"
+        },
+        {
+          "d": "命中后弹射一次，穿透 +1",
+          "p": {
+            "pierce": 2,
+            "dmg": 15,
+            "bounce": 1
+          },
+          "d_en": "Ricochet once on hit, pierce +1"
+        }
+      ],
+      "name_en": "Triple Shards",
+      "desc_en": "Fire three copper shards in a spread"
+    },
+    "aura": {
+      "id": "aura",
+      "name": "静电环场",
+      "rarity": "common",
+      "icon": "◎",
+      "color": "#9ed0d2",
+      "desc": "身周脉冲伤害",
+      "p": {
+        "dmg": 8,
+        "radius": 118,
+        "knock": 0,
+        "pull": 0
+      },
+      "ups": [
+        {
+          "d": "半径 +26",
+          "p": {
+            "radius": 144
+          },
+          "d_en": "Radius +26"
+        },
+        {
+          "d": "伤害 +4",
+          "p": {
+            "dmg": 12
+          },
+          "d_en": "Damage +4"
+        },
+        {
+          "d": "半径 +32，脉冲更密",
+          "p": {
+            "radius": 176
+          },
+          "d_en": "Radius +32, faster pulses"
+        },
+        {
+          "d": "引力脉冲 · 把敌人拉向自己",
+          "p": {
+            "dmg": 18,
+            "knock": 80,
+            "pull": 170
+          },
+          "d_en": "Gravity Pulse · Pulls enemies toward you"
+        }
+      ],
+      "name_en": "Static Ring",
+      "desc_en": "Pulse damage around you"
+    },
+    "boomer": {
+      "id": "boomer",
+      "name": "返程键帽",
+      "rarity": "common",
+      "icon": "↺",
+      "color": "#e5be83",
+      "desc": "飞出后折返，往返都造成伤害",
+      "p": {
+        "dmg": 15,
+        "count": 1,
+        "speed": 620,
+        "life": 1.5,
+        "slow": 0,
+        "split": 0
+      },
+      "ups": [
+        {
+          "d": "伤害 +5",
+          "p": {
+            "dmg": 20
+          },
+          "d_en": "Damage +5"
+        },
+        {
+          "d": "返程键帽 +1",
+          "p": {
+            "count": 2
+          },
+          "d_en": "Return Keycaps +1"
+        },
+        {
+          "d": "飞行距离 +40%",
+          "p": {
+            "speed": 760,
+            "life": 1.9
+          },
+          "d_en": "Travel distance +40%"
+        },
+        {
+          "d": "折返时分裂，命中减速",
+          "p": {
+            "dmg": 26,
+            "slow": 1.5,
+            "split": 1
+          },
+          "d_en": "Splits on return and slows on hit"
+        }
+      ],
+      "name_en": "Return Keycap",
+      "desc_en": "Deals damage on the way out and back"
+    },
+    "spark": {
+      "id": "spark",
+      "name": "焊枪火花",
+      "rarity": "common",
+      "icon": "✺",
+      "color": "#d4a36a",
+      "desc": "近身爆燃，持续灼损",
+      "p": {
+        "dmg": 10,
+        "radius": 100,
+        "burn": 2.5,
+        "burnDps": 4,
+        "knock": 50
+      },
+      "ups": [
+        {
+          "d": "爆燃范围 +30",
+          "p": {
+            "radius": 130
+          },
+          "d_en": "Burst range +30"
+        },
+        {
+          "d": "伤害 +5，灼损提高",
+          "p": {
+            "dmg": 15,
+            "burnDps": 6
+          },
+          "d_en": "Damage +5, stronger burn"
+        },
+        {
+          "d": "爆燃范围 +30，火焰外扩",
+          "p": {
+            "radius": 160
+          },
+          "d_en": "Burst range +30, flames spread outward"
+        },
+        {
+          "d": "烈焰风暴 · 击退与灼损大幅提升",
+          "p": {
+            "burnDps": 9,
+            "burn": 3.5,
+            "knock": 120
+          },
+          "d_en": "Firestorm · Much stronger knockback and burn"
+        }
+      ],
+      "name_en": "Solder Sparks",
+      "desc_en": "Close-range burst that burns over time"
+    },
+    "lance": {
+      "id": "lance",
+      "name": "跳线电矛",
+      "rarity": "rare",
+      "icon": "✧",
+      "color": "#f5ecd8",
+      "desc": "直线穿透，贯穿多个目标",
+      "p": {
+        "dmg": 22,
+        "pierce": 4,
+        "speed": 940,
+        "count": 1,
+        "explode": 0
+      },
+      "ups": [
+        {
+          "d": "伤害 +6",
+          "p": {
+            "dmg": 28
+          },
+          "d_en": "Damage +6"
+        },
+        {
+          "d": "穿透 +3",
+          "p": {
+            "pierce": 7
+          },
+          "d_en": "Pierce +3"
+        },
+        {
+          "d": "电矛 +1",
+          "p": {
+            "count": 2
+          },
+          "d_en": "Lances +1"
+        },
+        {
+          "d": "贯穿后爆裂",
+          "p": {
+            "dmg": 38,
+            "pierce": 10,
+            "explode": 80
+          },
+          "d_en": "Explodes after piercing"
+        }
+      ],
+      "name_en": "Jumper Lance",
+      "desc_en": "Pierces several targets in a straight line"
+    },
+    "chain": {
+      "id": "chain",
+      "name": "串联跳电",
+      "rarity": "rare",
+      "icon": "⚡",
+      "color": "#bca4d4",
+      "desc": "闪电链，跳向多个目标",
+      "p": {
+        "dmg": 16,
+        "jumps": 3,
+        "range": 250,
+        "decay": 0.15,
+        "stun": 0
+      },
+      "ups": [
+        {
+          "d": "跳跃 +1",
+          "p": {
+            "jumps": 4
+          },
+          "d_en": "Jumps +1"
+        },
+        {
+          "d": "伤害 +5",
+          "p": {
+            "dmg": 21
+          },
+          "d_en": "Damage +5"
+        },
+        {
+          "d": "跳跃 +2，衰减降低",
+          "p": {
+            "jumps": 6,
+            "decay": 0.06
+          },
+          "d_en": "Jumps +2, less damage falloff"
+        },
+        {
+          "d": "雷链定身 0.35 秒",
+          "p": {
+            "dmg": 28,
+            "range": 310,
+            "stun": 0.35
+          },
+          "d_en": "Chain lightning roots for 0.35 seconds"
+        }
+      ],
+      "name_en": "Chain Jump",
+      "desc_en": "Lightning jumps across several targets"
+    },
+    "heavy": {
+      "id": "heavy",
+      "name": "重锤敲轴",
+      "rarity": "rare",
+      "icon": "❖",
+      "color": "#d4a36a",
+      "desc": "大幅扇形重击并击退",
+      "p": {
+        "dmg": 46,
+        "range": 145,
+        "spread": 1.95,
+        "knock": 360,
+        "wave": 0
+      },
+      "ups": [
+        {
+          "d": "范围 +20",
+          "p": {
+            "range": 165
+          },
+          "d_en": "Range +20"
+        },
+        {
+          "d": "伤害 +12",
+          "p": {
+            "dmg": 58
+          },
+          "d_en": "Damage +12"
+        },
+        {
+          "d": "击退翻倍，伤害 +8",
+          "p": {
+            "knock": 720,
+            "dmg": 66
+          },
+          "d_en": "Double knockback, damage +8"
+        },
+        {
+          "d": "挥出裂地冲击波",
+          "p": {
+            "dmg": 80,
+            "range": 190,
+            "wave": 1
+          },
+          "d_en": "Launch a ground-splitting shockwave"
+        }
+      ],
+      "name_en": "Switch Hammer",
+      "desc_en": "Heavy sweep that knocks enemies back"
+    },
+    "seeker": {
+      "id": "seeker",
+      "name": "寻址信号",
+      "rarity": "rare",
+      "icon": "◉",
+      "color": "#e086c8",
+      "desc": "自动追踪最近的敌人",
+      "p": {
+        "dmg": 20,
+        "count": 1,
+        "steer": 6,
+        "explode": 0
+      },
+      "ups": [
+        {
+          "d": "追踪弹 +1",
+          "p": {
+            "count": 2
+          },
+          "d_en": "Homing shots +1"
+        },
+        {
+          "d": "伤害 +6",
+          "p": {
+            "dmg": 26
+          },
+          "d_en": "Damage +6"
+        },
+        {
+          "d": "追踪弹 +1，转向更快",
+          "p": {
+            "count": 3,
+            "steer": 9
+          },
+          "d_en": "Homing shots +1, sharper turns"
+        },
+        {
+          "d": "命中后爆炸",
+          "p": {
+            "dmg": 36,
+            "count": 4,
+            "explode": 80
+          },
+          "d_en": "Explodes on hit"
+        }
+      ],
+      "name_en": "Address Seeker",
+      "desc_en": "Homes in on the nearest enemy"
+    },
+    "frost": {
+      "id": "frost",
+      "name": "散热冷环",
+      "rarity": "rare",
+      "icon": "❄",
+      "color": "#9ed0d2",
+      "desc": "范围伤害并使敌人减速",
+      "p": {
+        "dmg": 14,
+        "radius": 130,
+        "slow": 2.2,
+        "stun": 0
+      },
+      "ups": [
+        {
+          "d": "半径 +30",
+          "p": {
+            "radius": 160
+          },
+          "d_en": "Radius +30"
+        },
+        {
+          "d": "减速延长至 3 秒",
+          "p": {
+            "slow": 3
+          },
+          "d_en": "Slow lasts 3 seconds"
+        },
+        {
+          "d": "伤害 +8",
+          "p": {
+            "dmg": 22
+          },
+          "d_en": "Damage +8"
+        },
+        {
+          "d": "冰封 · 定身 0.8 秒",
+          "p": {
+            "radius": 200,
+            "dmg": 30,
+            "stun": 0.8
+          },
+          "d_en": "Freeze · Roots for 0.8 seconds"
+        }
+      ],
+      "name_en": "Coolant Ring",
+      "desc_en": "Damages and slows nearby enemies"
+    },
+    "mine": {
+      "id": "mine",
+      "name": "压感焊雷",
+      "rarity": "rare",
+      "icon": "✹",
+      "color": "#d6b17b",
+      "desc": "布置感应地雷，敌人靠近即爆",
+      "p": {
+        "dmg": 42,
+        "radius": 78,
+        "count": 1,
+        "chain": 0
+      },
+      "ups": [
+        {
+          "d": "地雷 +1",
+          "p": {
+            "count": 2
+          },
+          "d_en": "Mines +1"
+        },
+        {
+          "d": "爆炸范围 +26",
+          "p": {
+            "radius": 104
+          },
+          "d_en": "Blast range +26"
+        },
+        {
+          "d": "伤害 +18",
+          "p": {
+            "dmg": 60
+          },
+          "d_en": "Damage +18"
+        },
+        {
+          "d": "连锁引爆附近地雷",
+          "p": {
+            "count": 3,
+            "dmg": 80,
+            "chain": 2
+          },
+          "d_en": "Sets off nearby mines in a chain"
+        }
+      ],
+      "name_en": "Pressure Mine",
+      "desc_en": "Plant proximity mines"
+    },
+    "ricochet": {
+      "id": "ricochet",
+      "name": "弹跳滚珠",
+      "rarity": "rare",
+      "icon": "⇄",
+      "color": "#f5ecd8",
+      "desc": "命中后跳向最近的未命中目标，敌人越密越强",
+      "p": {
+        "dmg": 16,
+        "count": 1,
+        "speed": 980,
+        "bounces": 3,
+        "search": 0,
+        "decay": 0.88,
+        "shock": 0
+      },
+      "ups": [
+        {
+          "d": "弹射 +1",
+          "p": {
+            "bounces": 4
+          },
+          "d_en": "Ricochets +1"
+        },
+        {
+          "d": "伤害 +5",
+          "p": {
+            "dmg": 21
+          },
+          "d_en": "Damage +5"
+        },
+        {
+          "d": "弹射 +2",
+          "p": {
+            "bounces": 6
+          },
+          "d_en": "Ricochets +2"
+        },
+        {
+          "d": "衰减降低，每次弹射附带冲击波",
+          "p": {
+            "decay": 0.94,
+            "shock": 60
+          },
+          "d_en": "Less damage falloff, shockwave on each ricochet"
+        }
+      ],
+      "name_en": "Bouncing Ball",
+      "desc_en": "Bounces to the nearest unhit enemy. Best against crowds."
+    },
+    "beam": {
+      "id": "beam",
+      "name": "激光校轴束",
+      "rarity": "rare",
+      "icon": "⌁",
+      "color": "#9ed0d2",
+      "desc": "瞬发贯穿光束，笔直蒸发一条线",
+      "p": {
+        "dmg": 34,
+        "range": 520,
+        "width": 18,
+        "reflect": 0,
+        "burn": 0,
+        "burnDps": 0
+      },
+      "ups": [
+        {
+          "d": "伤害 +10",
+          "p": {
+            "dmg": 44
+          },
+          "d_en": "Damage +10"
+        },
+        {
+          "d": "光束加宽",
+          "p": {
+            "width": 26
+          },
+          "d_en": "Wider beam"
+        },
+        {
+          "d": "折射 · 同时命中第二个目标",
+          "p": {
+            "reflect": 1
+          },
+          "d_en": "Refraction · Hits a second target"
+        },
+        {
+          "d": "灼热射线 · 命中附加灼损",
+          "p": {
+            "dmg": 58,
+            "burn": 2,
+            "burnDps": 8
+          },
+          "d_en": "Scorching Ray · Burns on hit"
+        }
+      ],
+      "name_en": "Align Laser",
+      "desc_en": "An instant beam that pierces a straight line"
+    },
+    "turret": {
+      "id": "turret",
+      "name": "焊锡炮台",
+      "rarity": "rare",
+      "icon": "▣",
+      "color": "#d6b17b",
+      "desc": "部署主动索敌射击的焊锡炮台",
+      "p": {
+        "dmg": 16,
+        "count": 1,
+        "duration": 8,
+        "range": 360,
+        "interval": 0.55
+      },
+      "ups": [
+        {
+          "d": "炮台 +1",
+          "p": {
+            "count": 2
+          },
+          "d_en": "Solder Turrets +1"
+        },
+        {
+          "d": "持续 +4 秒，伤害 +6",
+          "p": {
+            "duration": 12,
+            "dmg": 22
+          },
+          "d_en": "Duration +4 seconds, damage +6"
+        },
+        {
+          "d": "射程 +80，射击更快",
+          "p": {
+            "range": 440,
+            "interval": 0.42
+          },
+          "d_en": "Range +80, faster fire"
+        },
+        {
+          "d": "炮台 +1，伤害 +8",
+          "p": {
+            "count": 3,
+            "dmg": 30
+          },
+          "d_en": "Solder Turrets +1, damage +8"
+        }
+      ],
+      "name_en": "Solder Turret",
+      "desc_en": "Deploy a Solder Turret that tracks and fires on enemies"
+    },
+    "dash": {
+      "id": "dash",
+      "name": "滑轨冲刺",
+      "rarity": "epic",
+      "icon": "➤",
+      "color": "#9ed0d2",
+      "desc": "朝鼠标冲刺，伤害路径上的一切",
+      "p": {
+        "dmg": 28,
+        "dist": 170,
+        "segments": 1,
+        "iframe": 0.35,
+        "explode": 0
+      },
+      "ups": [
+        {
+          "d": "冲刺距离 +60",
+          "p": {
+            "dist": 230
+          },
+          "d_en": "Dash distance +60"
+        },
+        {
+          "d": "冲刺段数 +1（两段）",
+          "p": {
+            "segments": 2
+          },
+          "d_en": "Dash segments +1 (two total)"
+        },
+        {
+          "d": "距离 +70，无敌时间延长",
+          "p": {
+            "dist": 300,
+            "iframe": 0.6
+          },
+          "d_en": "Distance +70, longer invulnerability"
+        },
+        {
+          "d": "落点爆破 · 每段冲刺留下爆炸",
+          "p": {
+            "segments": 3,
+            "explode": 90
+          },
+          "d_en": "Blast Landing · Each dash segment ends in an explosion"
+        }
+      ],
+      "name_en": "Rail Dash",
+      "desc_en": "Dash toward your cursor and damage enemies in your path"
+    },
+    "nova": {
+      "id": "nova",
+      "name": "过载震波",
+      "rarity": "epic",
+      "icon": "✸",
+      "color": "#e5be83",
+      "desc": "以自身为中心扩散冲击波",
+      "p": {
+        "dmg": 26,
+        "radius": 220,
+        "echo": 0
+      },
+      "ups": [
+        {
+          "d": "半径 +35",
+          "p": {
+            "radius": 255
+          },
+          "d_en": "Radius +35"
+        },
+        {
+          "d": "伤害 +8",
+          "p": {
+            "dmg": 34
+          },
+          "d_en": "Damage +8"
+        },
+        {
+          "d": "半径 +40",
+          "p": {
+            "radius": 295
+          },
+          "d_en": "Radius +40"
+        },
+        {
+          "d": "二次爆冲 · 震波再扩散一圈",
+          "p": {
+            "dmg": 46,
+            "echo": 1
+          },
+          "d_en": "Second Surge · Releases another shockwave"
+        }
+      ],
+      "name_en": "Capacitor Surge",
+      "desc_en": "Release an expanding shockwave around you"
+    },
+    "orbit": {
+      "id": "orbit",
+      "name": "飞转铜轮",
+      "rarity": "epic",
+      "icon": "◈",
+      "color": "#e5be83",
+      "desc": "召唤追踪敌人的穿透铜轮",
+      "p": {
+        "dmg": 14,
+        "count": 1,
+        "speed": 520,
+        "pierce": 3,
+        "steer": 5,
+        "duration": 3.2
+      },
+      "ups": [
+        {
+          "d": "铜轮 +1",
+          "p": {
+            "count": 2
+          },
+          "d_en": "Copper wheels +1"
+        },
+        {
+          "d": "伤害 +4，追踪更紧",
+          "p": {
+            "dmg": 18,
+            "steer": 7
+          },
+          "d_en": "Damage +4, tighter tracking"
+        },
+        {
+          "d": "铜轮 +1，穿透 +2",
+          "p": {
+            "count": 3,
+            "pierce": 5
+          },
+          "d_en": "Copper wheels +1, pierce +2"
+        },
+        {
+          "d": "铜轮 +1，持续时间 +1.5 秒",
+          "p": {
+            "count": 4,
+            "duration": 4.7
+          },
+          "d_en": "Copper wheels +1, duration +1.5 seconds"
+        }
+      ],
+      "name_en": "Stray Copper Wheel",
+      "desc_en": "Summon piercing copper wheels that home in on enemies"
+    },
+    "poison": {
+      "id": "poison",
+      "name": "松香焊雾",
+      "rarity": "epic",
+      "icon": "☠",
+      "color": "#9ed0d2",
+      "desc": "在敌人位置释放一片持续伤害的毒雾",
+      "p": {
+        "dmg": 6,
+        "radius": 96,
+        "duration": 4.5,
+        "burst": 0
+      },
+      "ups": [
+        {
+          "d": "半径 +24",
+          "p": {
+            "radius": 120
+          },
+          "d_en": "Radius +24"
+        },
+        {
+          "d": "持续 +2 秒，伤害 +2",
+          "p": {
+            "duration": 6.5,
+            "dmg": 8
+          },
+          "d_en": "Duration +2 seconds, damage +2"
+        },
+        {
+          "d": "半径 +30",
+          "p": {
+            "radius": 150
+          },
+          "d_en": "Radius +30"
+        },
+        {
+          "d": "毒雾结束时爆裂",
+          "p": {
+            "dmg": 12,
+            "duration": 8,
+            "burst": 1
+          },
+          "d_en": "The cloud bursts as it expires"
+        }
+      ],
+      "name_en": "Rosin Mist",
+      "desc_en": "Create a lingering damage cloud at an enemy"
+    },
+    "meteor": {
+      "id": "meteor",
+      "name": "坠落长键",
+      "rarity": "epic",
+      "icon": "☄",
+      "color": "#d4a36a",
+      "desc": "延迟落下的范围重击",
+      "p": {
+        "dmg": 55,
+        "radius": 92,
+        "count": 1,
+        "fire": 0
+      },
+      "ups": [
+        {
+          "d": "伤害 +15",
+          "p": {
+            "dmg": 70
+          },
+          "d_en": "Damage +15"
+        },
+        {
+          "d": "落点 +1",
+          "p": {
+            "count": 2
+          },
+          "d_en": "Impact sites +1"
+        },
+        {
+          "d": "伤害 +20",
+          "p": {
+            "dmg": 90
+          },
+          "d_en": "Damage +20"
+        },
+        {
+          "d": "落键点持续灼损",
+          "p": {
+            "count": 3,
+            "fire": 1
+          },
+          "d_en": "Impact sites leave a burning area"
+        }
+      ],
+      "name_en": "Falling Spacebar",
+      "desc_en": "A delayed strike that damages an area"
+    },
+    "void": {
+      "id": "void",
+      "name": "磁吸焊盘",
+      "rarity": "epic",
+      "icon": "◍",
+      "color": "#bca4d4",
+      "desc": "焊盘将敌人拉向中心，收束时爆开",
+      "p": {
+        "dmg": 34,
+        "radius": 130,
+        "pull": 480,
+        "life": 1.2,
+        "explode": 160
+      },
+      "ups": [
+        {
+          "d": "牵引范围 +20",
+          "p": {
+            "radius": 150
+          },
+          "d_en": "Pull range +20"
+        },
+        {
+          "d": "磁吸持续 +0.4 秒",
+          "p": {
+            "life": 1.6
+          },
+          "d_en": "Pull duration +0.4 seconds"
+        },
+        {
+          "d": "伤害 +16",
+          "p": {
+            "dmg": 50
+          },
+          "d_en": "Damage +16"
+        },
+        {
+          "d": "收束爆炸范围大幅提升",
+          "p": {
+            "explode": 280
+          },
+          "d_en": "Much larger detonation area"
+        }
+      ],
+      "name_en": "Magnet Pad",
+      "desc_en": "A pad pulls enemies inward, then explodes"
+    },
+    "storm": {
+      "id": "storm",
+      "name": "主板落雷",
+      "rarity": "epic",
+      "icon": "☈",
+      "color": "#e5be83",
+      "desc": "天降连锁落雷，眩晕敌人",
+      "p": {
+        "dmg": 38,
+        "count": 5,
+        "radius": 72,
+        "stun": 0.5
+      },
+      "ups": [
+        {
+          "d": "落雷 +1",
+          "p": {
+            "count": 6
+          },
+          "d_en": "Lightning strikes +1"
+        },
+        {
+          "d": "伤害 +12",
+          "p": {
+            "dmg": 50
+          },
+          "d_en": "Damage +12"
+        },
+        {
+          "d": "爆炸范围 +20",
+          "p": {
+            "radius": 92
+          },
+          "d_en": "Blast range +20"
+        },
+        {
+          "d": "落雷 +1，眩晕更久",
+          "p": {
+            "count": 7,
+            "stun": 0.8,
+            "dmg": 62
+          },
+          "d_en": "Lightning strikes +1, longer stun"
+        }
+      ],
+      "name_en": "Board Lightning",
+      "desc_en": "Call down chained lightning that stuns enemies"
+    },
+    "hunt": {
+      "id": "hunt",
+      "name": "红笔批注",
+      "rarity": "epic",
+      "icon": "◎",
+      "color": "#eb5a64",
+      "desc": "标记一片敌人，使其受到的所有伤害提高",
+      "p": {
+        "dmg": 10,
+        "radius": 150,
+        "duration": 4,
+        "amp": 1.3
+      },
+      "ups": [
+        {
+          "d": "标记范围 +40",
+          "p": {
+            "radius": 190
+          },
+          "d_en": "Mark range +40"
+        },
+        {
+          "d": "标记持续 +2 秒",
+          "p": {
+            "duration": 6
+          },
+          "d_en": "Mark duration +2 seconds"
+        },
+        {
+          "d": "易伤 +10%",
+          "p": {
+            "amp": 1.4
+          },
+          "d_en": "Damage taken +10%"
+        },
+        {
+          "d": "伤害 +6，范围 +50，易伤 +10%",
+          "p": {
+            "dmg": 16,
+            "radius": 240,
+            "duration": 8,
+            "amp": 1.5
+          },
+          "d_en": "Damage +6, range +50, damage taken +10%"
+        }
+      ],
+      "name_en": "Red-Pen Mark",
+      "desc_en": "Mark an area so enemies take more damage from all sources"
+    },
+    "execute": {
+      "id": "execute",
+      "name": "强制拔键",
+      "rarity": "legend",
+      "icon": "⚔",
+      "color": "#eb5a64",
+      "desc": "拔除低血量敌人，对清理核心造成额外伤害",
+      "p": {
+        "dmg": 55,
+        "radius": 190,
+        "threshold": 0.28,
+        "bossMul": 1.8
+      },
+      "ups": [
+        {
+          "d": "范围 +40",
+          "p": {
+            "radius": 230
+          },
+          "d_en": "Range +40"
+        },
+        {
+          "d": "伤害 +20",
+          "p": {
+            "dmg": 75
+          },
+          "d_en": "Damage +20"
+        },
+        {
+          "d": "拔除触发线 +8 个百分点",
+          "p": {
+            "threshold": 0.36
+          },
+          "d_en": "Execution threshold +8 percentage points"
+        },
+        {
+          "d": "范围 +50，对清理核心伤害提高",
+          "p": {
+            "radius": 280,
+            "dmg": 95,
+            "bossMul": 2.2
+          },
+          "d_en": "Range +50, more damage to the Purge Core"
+        }
+      ],
+      "name_en": "Keycap Puller",
+      "desc_en": "Execute low-health enemies and deal extra damage to the Purge Core"
+    },
+    "swarm": {
+      "id": "swarm",
+      "name": "备用键群",
+      "rarity": "legend",
+      "icon": "⬡",
+      "color": "#9ed0d2",
+      "desc": "放出环绕的备用键帽，自动索敌射击",
+      "p": {
+        "dmg": 9,
+        "count": 4,
+        "duration": 6,
+        "explode": 0
+      },
+      "ups": [
+        {
+          "d": "备用键帽 +1",
+          "p": {
+            "count": 5
+          },
+          "d_en": "Spare keycaps +1"
+        },
+        {
+          "d": "伤害 +4",
+          "p": {
+            "dmg": 13
+          },
+          "d_en": "Damage +4"
+        },
+        {
+          "d": "持续时间 +2 秒",
+          "p": {
+            "duration": 8
+          },
+          "d_en": "Duration +2 seconds"
+        },
+        {
+          "d": "备用键帽 +1，弹片命中爆炸",
+          "p": {
+            "count": 6,
+            "dmg": 18,
+            "explode": 60
+          },
+          "d_en": "Spare keycaps +1, shards explode on hit"
+        }
+      ],
+      "name_en": "Spare Swarm",
+      "desc_en": "Orbiting spare keycaps track and fire on enemies"
+    },
+    "timewarp": {
+      "id": "timewarp",
+      "name": "降频缓存",
+      "rarity": "legend",
+      "icon": "◷",
+      "color": "#bca4d4",
+      "desc": "扭曲时间：敌人减速，自己加速",
+      "p": {
+        "slowFrac": 0.45,
+        "duration": 3.5,
+        "haste": 1.25,
+        "finalNova": 0
+      },
+      "ups": [
+        {
+          "d": "减速更强",
+          "p": {
+            "slowFrac": 0.55
+          },
+          "d_en": "Stronger slow"
+        },
+        {
+          "d": "持续 +1 秒",
+          "p": {
+            "duration": 4.5
+          },
+          "d_en": "Duration +1 second"
+        },
+        {
+          "d": "自身加速提升",
+          "p": {
+            "haste": 1.4
+          },
+          "d_en": "Greater speed boost"
+        },
+        {
+          "d": "结束时爆开脉冲",
+          "p": {
+            "duration": 5.5,
+            "finalNova": 1
+          },
+          "d_en": "Pulses outward when ending"
+        }
+      ],
+      "name_en": "Underclock Cache",
+      "desc_en": "Warp time, slowing enemies and speeding yourself up"
+    },
+    "ubw": {
+      "id": "ubw",
+      "name": "全键齐发",
+      "rarity": "legend",
+      "icon": "⚔",
+      "color": "#e5be83",
+      "desc": "周围随机开启黄铜插口，每个依次推出三枚铜插针",
+      "p": {
+        "gates": 3,
+        "swords": 3,
+        "dmg": 10,
+        "speed": 900,
+        "explode": 0,
+        "radius": 60,
+        "field": 0
+      },
+      "ups": [
+        {
+          "d": "插口 +2",
+          "p": {
+            "gates": 5
+          },
+          "d_en": "Sockets +2"
+        },
+        {
+          "d": "伤害 +4",
+          "p": {
+            "dmg": 14
+          },
+          "d_en": "Damage +4"
+        },
+        {
+          "d": "铜插针落地后延迟爆炸（半径 60）",
+          "p": {
+            "explode": 1
+          },
+          "d_en": "Copper pins explode shortly after landing (radius 60)"
+        },
+        {
+          "d": "插口 +1，展开联排电路（8 枚插针齐爆）",
+          "p": {
+            "gates": 6,
+            "field": 1
+          },
+          "d_en": "Sockets +1, open a circuit barrage (8 pins detonate together)"
+        }
+      ],
+      "name_en": "All-Key Volley",
+      "desc_en": "Open brass sockets around you. Each launches three copper pins."
+    }
+  },
+  "enemies": {
+    "grunt": {
+      "id": "grunt",
+      "name": "乱码碎片",
+      "hp": 16,
+      "speed": 64,
+      "dmg": 7,
+      "r": 12,
+      "xp": 1,
+      "color": "#eb5a64",
+      "sides": 3,
+      "ai": "chase",
+      "name_en": "Glitch Shard"
+    },
+    "runner": {
+      "id": "runner",
+      "name": "走线虫",
+      "hp": 11,
+      "speed": 142,
+      "dmg": 6,
+      "r": 9,
+      "xp": 1,
+      "color": "#d4a36a",
+      "sides": 4,
+      "ai": "zig",
+      "name_en": "Trace Bug"
+    },
+    "brute": {
+      "id": "brute",
+      "name": "熔断重块",
+      "hp": 98,
+      "speed": 40,
+      "dmg": 18,
+      "r": 21,
+      "xp": 2,
+      "color": "#bca4d4",
+      "sides": 5,
+      "ai": "chase",
+      "knockRes": 0.45,
+      "name_en": "Blown Fuse Block"
+    },
+    "spitter": {
+      "id": "spitter",
+      "name": "脉冲栓",
+      "hp": 38,
+      "speed": 52,
+      "dmg": 8,
+      "r": 14,
+      "xp": 2,
+      "color": "#9ed0d2",
+      "sides": 6,
+      "ai": "ranged",
+      "fire": 2.4,
+      "bdmg": 9,
+      "name_en": "Pulse Pin"
+    },
+    "splitter": {
+      "id": "splitter",
+      "name": "分线块",
+      "hp": 56,
+      "speed": 60,
+      "dmg": 10,
+      "r": 17,
+      "xp": 2,
+      "color": "#e086c8",
+      "sides": 8,
+      "ai": "chase",
+      "split": 2,
+      "name_en": "Splitter Block"
+    },
+    "phaser": {
+      "id": "phaser",
+      "name": "虚焊体",
+      "hp": 46,
+      "speed": 76,
+      "dmg": 12,
+      "r": 13,
+      "xp": 2,
+      "color": "#bca4d4",
+      "sides": 4,
+      "ai": "phase",
+      "phase": 3,
+      "name_en": "Cold Solder"
+    },
+    "bomber": {
+      "id": "bomber",
+      "name": "鼓包电容",
+      "hp": 30,
+      "speed": 108,
+      "dmg": 8,
+      "r": 12,
+      "xp": 2,
+      "color": "#d4a36a",
+      "sides": 4,
+      "ai": "bomber",
+      "bombR": 96,
+      "bombDmg": 30,
+      "name_en": "Bulged Cap"
+    },
+    "healer": {
+      "id": "healer",
+      "name": "旧补丁",
+      "hp": 80,
+      "speed": 46,
+      "dmg": 8,
+      "r": 16,
+      "xp": 4,
+      "color": "#9ed0d2",
+      "sides": 6,
+      "ai": "healer",
+      "healR": 190,
+      "healPct": 0.12,
+      "skillCd": 3.2,
+      "name_en": "Old Patch"
+    },
+    "summoner": {
+      "id": "summoner",
+      "name": "报错源",
+      "hp": 95,
+      "speed": 42,
+      "dmg": 10,
+      "r": 18,
+      "xp": 5,
+      "color": "#bca4d4",
+      "sides": 7,
+      "ai": "summoner",
+      "summonCd": 4.6,
+      "name_en": "Error Source"
+    },
+    "warden": {
+      "id": "warden",
+      "name": "绝缘盾",
+      "hp": 135,
+      "speed": 44,
+      "dmg": 12,
+      "r": 20,
+      "xp": 4,
+      "color": "#9ed0d2",
+      "sides": 6,
+      "ai": "warden",
+      "wardR": 230,
+      "wardMul": 0.72,
+      "name_en": "Insulator Shield"
+    },
+    "sniper": {
+      "id": "sniper",
+      "name": "激光检针",
+      "hp": 46,
+      "speed": 58,
+      "dmg": 10,
+      "r": 13,
+      "xp": 3,
+      "color": "#f0a854",
+      "sides": 4,
+      "ai": "sniper",
+      "charge": 1.2,
+      "fireCd": 4.2,
+      "bdmg": 13,
+      "name_en": "Laser Probe"
+    },
+    "mite": {
+      "id": "mite",
+      "name": "静电尘",
+      "hp": 8,
+      "speed": 120,
+      "dmg": 5,
+      "r": 7,
+      "xp": 1,
+      "color": "#e086c8",
+      "sides": 3,
+      "ai": "chase",
+      "name_en": "Static Dust"
+    },
+    "elite": {
+      "id": "elite",
+      "name": "保险丝守卫",
+      "hp": 420,
+      "speed": 46,
+      "dmg": 24,
+      "r": 30,
+      "xp": 15,
+      "color": "#e5be83",
+      "sides": 6,
+      "ai": "chase",
+      "elite": true,
+      "knockRes": 0.25,
+      "name_en": "Fuse Warden"
+    },
+    "boss": {
+      "id": "boss",
+      "name": "总机清理核心",
+      "hp": 110000,
+      "speed": 58,
+      "dmg": 30,
+      "r": 48,
+      "xp": 60,
+      "color": "#eb5a64",
+      "sides": 8,
+      "ai": "boss",
+      "boss": true,
+      "knockRes": 0.05,
+      "name_en": "Mainframe Purge Core"
+    }
+  },
+  "waves": [
+    {
+      "t": 0,
+      "name": "误报潮",
+      "color": "#eb5a64",
+      "spawn": 1.15,
+      "count": 1,
+      "hp": 1,
+      "speed": 1,
+      "pool": {
+        "grunt": 10
+      },
+      "tip": "刚通电，点按试试手感",
+      "name_en": "False Alerts",
+      "tip_en": "Power's on. Tap to test."
+    },
+    {
+      "t": 48,
+      "name": "走线激增",
+      "color": "#d4a36a",
+      "spawn": 1,
+      "count": 1,
+      "hp": 1.15,
+      "speed": 1.06,
+      "pool": {
+        "grunt": 6,
+        "runner": 5
+      },
+      "tip": "走线虫变快了",
+      "name_en": "Trace Surge",
+      "tip_en": "Trace Bugs are faster now."
+    },
+    {
+      "t": 96,
+      "name": "脉冲防线",
+      "color": "#9ed0d2",
+      "spawn": 0.92,
+      "count": 1,
+      "hp": 1.35,
+      "speed": 1.1,
+      "pool": {
+        "grunt": 5,
+        "runner": 4,
+        "spitter": 3
+      },
+      "tip": "脉冲栓在远处放电",
+      "name_en": "Pulse Line",
+      "tip_en": "Pulse Pins shoot from afar."
+    },
+    {
+      "t": 144,
+      "name": "电容过载",
+      "color": "#bca4d4",
+      "spawn": 0.85,
+      "count": 2,
+      "hp": 1.6,
+      "speed": 1.12,
+      "pool": {
+        "grunt": 3,
+        "runner": 3,
+        "brute": 3,
+        "splitter": 2,
+        "bomber": 3,
+        "sniper": 1
+      },
+      "tip": "留意鼓包电容和激光检针",
+      "name_en": "Cap Overload",
+      "tip_en": "Watch for Bulged Caps and probes."
+    },
+    {
+      "t": 192,
+      "name": "虚焊干扰",
+      "color": "#bca4d4",
+      "spawn": 0.74,
+      "count": 3,
+      "hp": 1.85,
+      "speed": 1.16,
+      "pool": {
+        "runner": 3,
+        "phaser": 3,
+        "splitter": 2,
+        "spitter": 2,
+        "healer": 1,
+        "sniper": 1
+      },
+      "tip": "虚焊体会短暂消失",
+      "name_en": "Cold-Solder Jam",
+      "tip_en": "Cold Solder blinks out briefly."
+    },
+    {
+      "t": 240,
+      "name": "保险丝拦截",
+      "color": "#e5be83",
+      "spawn": 0.68,
+      "count": 3,
+      "hp": 2.15,
+      "speed": 1.2,
+      "pool": {
+        "grunt": 3,
+        "brute": 2,
+        "spitter": 2,
+        "phaser": 2,
+        "splitter": 2,
+        "summoner": 1,
+        "warden": 1
+      },
+      "tip": "保险丝守卫进场了",
+      "elite": true,
+      "name_en": "Fuse Interception",
+      "tip_en": "Fuse Warden's here."
+    },
+    {
+      "t": 288,
+      "name": "报错洪流",
+      "color": "#e086c8",
+      "spawn": 0.6,
+      "count": 4,
+      "hp": 2.5,
+      "speed": 1.24,
+      "pool": {
+        "grunt": 3,
+        "runner": 4,
+        "brute": 3,
+        "spitter": 3,
+        "phaser": 3,
+        "splitter": 2,
+        "bomber": 2,
+        "healer": 1,
+        "summoner": 1,
+        "warden": 1,
+        "sniper": 1
+      },
+      "tip": "全员涌上来了",
+      "name_en": "Error Flood",
+      "tip_en": "All types incoming."
+    },
+    {
+      "t": 336,
+      "name": "全线超频",
+      "color": "#d4a36a",
+      "spawn": 0.54,
+      "count": 4,
+      "hp": 2.95,
+      "speed": 1.28,
+      "pool": {
+        "grunt": 4,
+        "runner": 4,
+        "brute": 3,
+        "spitter": 3,
+        "phaser": 3,
+        "splitter": 3,
+        "bomber": 2,
+        "healer": 1,
+        "summoner": 1,
+        "warden": 1,
+        "sniper": 1
+      },
+      "tip": "快满屏了，找缝走",
+      "elite": true,
+      "name_en": "Full Overclock",
+      "tip_en": "Getting crowded. Find gaps."
+    },
+    {
+      "t": 384,
+      "name": "最终封锁",
+      "color": "#bca4d4",
+      "spawn": 0.48,
+      "count": 4,
+      "hp": 3.5,
+      "speed": 1.32,
+      "pool": {
+        "grunt": 4,
+        "runner": 4,
+        "brute": 3,
+        "spitter": 3,
+        "phaser": 3,
+        "splitter": 3,
+        "bomber": 3,
+        "healer": 1,
+        "summoner": 1,
+        "warden": 1,
+        "sniper": 1
+      },
+      "tip": "留条退路",
+      "elite": true,
+      "name_en": "Final Lockdown",
+      "tip_en": "Keep an exit open."
+    },
+    {
+      "t": 432,
+      "name": "总机清理核心",
+      "color": "#eb5a64",
+      "spawn": 0.44,
+      "count": 4,
+      "hp": 4.2,
+      "speed": 1.36,
+      "pool": {
+        "runner": 4,
+        "brute": 3,
+        "spitter": 3,
+        "phaser": 3,
+        "splitter": 2,
+        "bomber": 2,
+        "sniper": 2
+      },
+      "tip": "清理核心上线",
+      "boss": true,
+      "name_en": "Mainframe Purge Core",
+      "tip_en": "Purge Core online."
+    }
+  ],
+  "slots": [
+    {
+      "id": "tap",
+      "name": "点按",
+      "glyph": "●",
+      "color": "#d6b17b",
+      "hint": "按下即触发",
+      "cd": 0.8,
+      "dmg": 1,
+      "range": 1,
+      "casts": 1,
+      "interval": 0.09,
+      "short": "标准释放 ×1.0",
+      "mod": "冷却 0.80s · 单发 ×1.0",
+      "name_en": "Tap",
+      "hint_en": "Fires on press",
+      "short_en": "Standard cast ×1.0",
+      "mod_en": "0.80s cooldown · Single cast ×1.0"
+    },
+    {
+      "id": "multi",
+      "name": "连点",
+      "glyph": "●●●",
+      "color": "#9ed0d2",
+      "hint": "连点第 2 下起",
+      "cd": 1.25,
+      "dmg": 1,
+      "range": 1.05,
+      "casts": 3,
+      "interval": 0.09,
+      "short": "三连发 · 每发 ×1.0",
+      "mod": "连发 3 次 · 无伤害衰减",
+      "name_en": "Double-Tap",
+      "hint_en": "Fires on the second tap",
+      "short_en": "Triple cast · Each ×1.0",
+      "mod_en": "Three casts · Full damage per cast"
+    },
+    {
+      "id": "short",
+      "name": "短按",
+      "glyph": "◐",
+      "color": "#e5be83",
+      "hint": "按住 0.12 秒",
+      "cd": 1.35,
+      "dmg": 1.6,
+      "range": 1.4,
+      "casts": 1,
+      "interval": 0.09,
+      "short": "强化一击 · 范围 ×1.4 / 伤害 ×1.6",
+      "mod": "大范围爆发 · 冷却更长",
+      "name_en": "Short Hold",
+      "hint_en": "Hold for 0.12 seconds",
+      "short_en": "Power cast · Range ×1.4 / Damage ×1.6",
+      "mod_en": "Wide burst · Longer cooldown"
+    },
+    {
+      "id": "hold",
+      "name": "按住",
+      "glyph": "▬",
+      "color": "#d4a36a",
+      "hint": "按住蓄力，松手释放",
+      "cd": 0.45,
+      "dmg": 1,
+      "range": 1.15,
+      "casts": 1,
+      "interval": 0.09,
+      "short": "蓄力释放 · 每层 ×1.0",
+      "mod": "按住蓄力 · 无伤害衰减",
+      "name_en": "Charge Hold",
+      "hint_en": "Hold to charge, release to fire",
+      "short_en": "Charged release · Each charge ×1.0",
+      "mod_en": "Hold to charge · Full damage per charge"
+    }
+  ],
+  "story_wave_times": [
+    0,
+    21,
+    42,
+    63,
+    84,
+    105,
+    126,
+    141,
+    156,
+    170
+  ],
+  "story_time": 210,
+  "classic_time": 480,
+  "rarity": {
+    "common": {
+      "name": "普通",
+      "color": "#d2c3cd",
+      "drop": 10,
+      "up": 8,
+      "name_en": "Common"
+    },
+    "rare": {
+      "name": "稀有",
+      "color": "#9ed0d2",
+      "drop": 6,
+      "up": 5,
+      "name_en": "Rare"
+    },
+    "epic": {
+      "name": "史诗",
+      "color": "#bca4d4",
+      "drop": 3,
+      "up": 3,
+      "name_en": "Epic"
+    },
+    "legend": {
+      "name": "传说",
+      "color": "#d4a36a",
+      "drop": 1,
+      "up": 1,
+      "name_en": "Legendary"
+    }
+  },
+  "blessings": [
+    {
+      "id": "g",
+      "mark": "[G]",
+      "name": "倒置引力",
+      "color": "#e5be83",
+      "name_en": "Inverted Gravity"
+    },
+    {
+      "id": "q",
+      "mark": "[Q]",
+      "name": "身外替身",
+      "color": "#bca4d4",
+      "name_en": "Soul Double"
+    },
+    {
+      "id": "f",
+      "mark": "[F]",
+      "name": "折页展开",
+      "color": "#d4a36a",
+      "name_en": "Foldout"
+    }
+  ],
+  "constants": {
+    "MAX_LV": 5,
+    "MAX_ENEMIES": 420,
+    "MAX_EBULLETS": 320,
+    "SUPPORT_CAPS": {
+      "warden": 3,
+      "healer": 6,
+      "summoner": 4,
+      "sniper": 24
+    },
+    "MAX_FX": 420,
+    "TAU": 6.283185307179586,
+    "SLOT_COLOR": "#b98a4a",
+    "SLOT_CAP": 2,
+    "SLOT_CAP_MAX": 6,
+    "SLOT_MIN_CD_MUL": 0.01,
+    "SLOT_MAX_LEVEL": 5,
+    "HOLD_MAX_CHARGES": 6
+  },
+  "story_boss_hp": 3000,
+  "player": {
+    "hp": 200,
+    "maxHp": 200,
+    "r": 15,
+    "speed": 350
+  },
+  "initial": {
+    "slot": "tap",
+    "skill": "slash",
+    "spawnT": 0.4,
+    "squadT": 7
+  },
+  "result": {
+    "a_seconds": 150,
+    "b_seconds": 90
+  },
+  "xp": {
+    "base": 8,
+    "linear": 3,
+    "quadratic": 0.14
+  }
+}

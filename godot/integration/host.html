@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHIFT MISSING · Shift 失踪事件</title>
+<style>
+:root{color-scheme:dark;background:#1b1422;color:#f5ecd8;font-family:system-ui,sans-serif}
+body{margin:0;overflow:hidden}
+iframe,main{position:fixed;inset:0;width:100%;height:100%;border:0;background:#211627}
+[hidden]{display:none!important}
+.ticket{padding:22px 34px;border:1px solid #977d59;border-radius:8px;background:#2d2234;text-align:center;box-shadow:0 24px 100px #1b1422}
+.ticket strong{display:block;color:#312336;background:#f5ecd8;border-radius:4px;padding:8px 16px;font-weight:650}
+.ticket p{color:#d2c3cd;margin:14px 0 0}
+#offline{display:grid;place-items:center}
+</style>
+</head>
+<body>
+<main id="offline" hidden><div class="ticket"><strong>黄昏维修站 · 调度台</strong><p>浏览器版需要通过网页服务器打开。</p><p>没有网络时，可从桌面版进入离线过载试炼。</p></div></main>
+<iframe id="engine" title="空格站 · 五班主线" allow="fullscreen; autoplay" hidden></iframe>
+<script>
+'use strict';
+const normalizeLanguage = value => value === 'en' || value === 'zh' ? value : '';
+const languageKey = 'shift.language';
+function initialLanguage() {
+  const requested = normalizeLanguage(new URLSearchParams(location.search).get('lang'));
+  if (requested) return requested;
+  try {
+    const stored = normalizeLanguage(localStorage.getItem(languageKey));
+    if (stored) return stored;
+  } catch (_) {}
+  return /^zh(?:-|$)/i.test(navigator.language || 'zh') ? 'zh' : 'en';
+}
+let hostLanguage = initialLanguage();
+const english = {
+  "SHIFT MISSING · Shift 失踪事件": "SHIFT MISSING",
+  "黄昏维修站 · 调度台": "Dusk Repair Station · Dispatch",
+  "浏览器版需要通过网页服务器打开。": "Open the browser edition through a local web server.",
+  "没有网络时，可从桌面版进入离线过载试炼。": "The desktop edition opens Overload Trial offline.",
+  "空格站 · 五班主线": "Spacebar Station · Five-Shift Campaign"
+};
+const tr = source => hostLanguage === 'en' ? english[source] || source : source;
+const fixedCopy = [];
+const copyWalker = document.createTreeWalker(document, NodeFilter.SHOW_TEXT);
+for (let node = copyWalker.nextNode(); node; node = copyWalker.nextNode()) {
+  const key = node.data.trim();
+  if (!node.parentElement?.closest('script, style') && Object.hasOwn(english, key)) {
+    fixedCopy.push(() => { node.data = tr(key); });
+  }
+}
+for (const element of document.querySelectorAll('[title], [aria-label]')) {
+  for (const attr of ['title', 'aria-label']) {
+    const key = element.getAttribute(attr);
+    if (Object.hasOwn(english, key)) fixedCopy.push(() => element.setAttribute(attr, tr(key)));
+  }
+}
+function renderHostLanguage(value = hostLanguage) {
+  hostLanguage = value;
+  document.documentElement.lang = value === 'zh' ? 'zh-CN' : 'en';
+  fixedCopy.forEach(update => update());
+}
+renderHostLanguage();
+const engine = document.getElementById('engine');
+if (location.protocol === 'file:') {
+  document.getElementById('offline').hidden = false;
+} else {
+  engine.hidden = false;
+  engine.src = 'game/engine.html?lang=' + hostLanguage;
+}
+</script>
+</body>
+</html>

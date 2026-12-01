@@ -1,0 +1,8 @@
+godot/.godot/
+exports/
+*.tmp
+*.log
+*.pck
+*.exe
+.env
+.env.*

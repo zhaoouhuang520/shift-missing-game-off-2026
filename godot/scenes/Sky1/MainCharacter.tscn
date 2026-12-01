@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cqflwx6x8px7a"]
+
+[ext_resource type="Script" uid="uid://1tvfeou44ljl" path="res://scripts/Sky1/TestCharacter.gd" id="1_ud4v6"]
+[ext_resource type="Texture2D" uid="uid://d2gpydhtt72gq" path="res://art/asset-courier.png" id="2_h0bqc"]
+[ext_resource type="Script" uid="uid://crwhluhkbd45f" path="res://scripts/Sky1/InvisibleInGame.gd" id="3_cx0jp"]
+
+[node name="MainCharacter" type="CharacterBody2D" unique_id=213859487]
+script = ExtResource("1_ud4v6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=700591002]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("2_h0bqc")
+script = ExtResource("3_cx0jp")
